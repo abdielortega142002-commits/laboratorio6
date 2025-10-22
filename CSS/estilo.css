@@ -1,0 +1,324 @@
+*{
+    padding: auto;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #000;
+}
+
+header {
+	background-color: #1ab6c1;
+	padding: 20px;
+	text-align: center;
+    text-transform: uppercase;
+    padding: 15px;
+    border-radius: 30px;
+    box-sizing: border-box;
+    position: relative;
+    margin-block: 20px;
+    border: 5px solid #000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-shadow: #0B95E0 1px 1px 2px;
+}
+
+header p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+    text-transform: uppercase;
+    margin-top: 8px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    color: blue;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+body {
+    background-color: #D9F6FB;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+
+.navbar{
+    background-color: #1ab6c1;
+    display: flex;
+    border-radius: 30px;
+    margin-bottom: 16px;
+    padding: 9px;
+    justify-content: center;
+    margin-bottom: 20px;
+    border: 3px solid #000;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex; 
+    gap: 40px;
+    align-items: center;
+    margin: 0px;
+    padding: 3px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    color: #000;
+    padding: 10px 10px;
+    display: inline-block;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    position: relative;
+}
+.navbar ul li a:hover{
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.navbar ul li a::after{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #333333;
+    left: 50%;
+    bottom: 5px;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+.navbar ul li a:hover::after{
+    width: 100%;
+}
+#post-dos .post-body table{
+    display: block; 
+    border: none;
+    background: transparent;
+    margin: 50px; 
+    padding: 5px;
+}
+
+#post-dos .post-body table tr,
+#post-dos .post-body table td{
+   display: block; 
+    width: 100%;
+    border: none; 
+    padding: 0; 
+    background: transparent;
+    margin: 0 auto;
+}
+
+#post-dos .post-body table img{
+    display: block;
+    width: 75%; 
+    max-width: 800px; 
+    height: auto;
+    margin: 36px auto; 
+    border-radius: 14px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.16); 
+    border: 5px solid rgba(255,255,255,0.9); 
+    background-color: #fff;
+    filter: grayscale(6%); 
+    transition: transform 220ms ease, box-shadow 220ms ease, filter 220ms ease;
+    gap: 40px;
+    
+
+}
+
+#post-dos .post-body table img:hover{
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 20px 44px rgba(0,0,0,0.28);
+    filter: none;
+}
+
+.post-header img{
+    display: block;
+    max-width: 900px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 18px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+.post {
+    background-color: #8DF4DC;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    border-style: solid;
+}
+
+#post-uno {
+    background-color: #8FF3F5;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+
+}
+
+#post-uno p{
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: justify;
+    line-height: 1.5;
+    padding: 12px;
+}
+
+h3{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    text-decoration: underline;
+    font-size: 24px;
+    font-weight: bold;
+    color:#E04A43;
+}
+
+#post-dos {
+    background-color: #52dbea;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+#post-dos p {
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+#post-uno table{
+    margin: 0 auto;
+    border-collapse: collapse;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-style: solid;
+}
+
+#post-uno table, th, td {
+    border: 1px solid #000;
+    padding: 8px 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#post-body{
+    text-align: center;
+    margin: 20px 0;
+    padding: 12px;
+    border: 1px solid #000;
+    border-radius: 8px;
+}
+
+#post-body table, tr, td {
+    border: 3.6px solid #000 dashed ;
+    padding: 8px 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+    border-style: groove
+}
+
+#post-body table, tr, td:hover {
+    color: #000;
+    font-weight: bold;
+    background-color: rgb(0, 187, 255);
+}
+
+
+footer{
+    text-align: center;
+    padding: 3px;
+    border: 2.5px solid #000;
+    margin-top: 5px;
+    background-color: #1ab6c1;
+    border-radius: 30px;
+    box-sizing: border-box;
+    position: relative;
+    text-transform: uppercase;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+h4{
+    color: #000;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: underline;
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+fieldset{
+    border: none;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: transparent;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+fieldset input[type="submit"]{
+    width: 30%;
+    padding: 5.5px;
+    margin: 10px auto;
+    border-radius: 15px;
+    box-sizing: border-box;
+    background-color: #EB9226;
+    color: #000;
+    text-transform: uppercase;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+fieldset input[type="submit"]:hover{
+    background-color: #FFA500;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+fieldset input[type="text"],
+fieldset input[type="email"],
+fieldset input[type="password"]{
+    width: 45%;
+    padding: 8px;
+    margin: 10px 0;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+fieldset input[type="text"]:focus,
+fieldset input[type="email"]:focus,
+fieldset input[type="password"]:focus{
+    border-color: #66afe9;
+    outline: none;
+    box-shadow: 0 0 5px rgba(102, 175, 233, .6);
+}
+
+fieldset input[type="checkbox"]{
+    margin-right: 16px;
+    transform: scale(1.2);
+    vertical-align: middle;
+    
+}
+fieldset label{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    vertical-align: middle;
+    text-transform: capitalize;
+    font-weight: bold;
+}
